@@ -3227,7 +3227,7 @@ BirdKeeperGroup:
 	tr_mon 61, PIDGEOT
 	end_trainer
 
-	def_trainer KINSLEY, "Kinsey" ; MISMATCH
+	def_trainer KINSLEY, "Bene" ; MISMATCH
 	tr_mon 58, FARFETCH_D
 	tr_mon 58, DODRIO
 	tr_mon 58, PIDGEOTTO
@@ -4289,7 +4289,7 @@ BeautyGroup:
 	tr_mon 59, PARASECT
 	end_trainer
 
-	def_trainer VALENCIA, "Valencia"
+	def_trainer VALENCIA, "Jutta"
 	tr_mon 18, SUNKERN
 	tr_mon 18, SKIPLOOM
 	tr_mon 18, SUNFLORA
@@ -4304,7 +4304,7 @@ BeautyGroup:
 	tr_mon 16, WIGGLYTUFF
 	end_trainer
 
-	def_trainer CASSANDRA, "Cassy"
+	def_trainer CASSANDRA, "Aline"
 	tr_mon 16, CLEFABLE
 	tr_mon 16, WIGGLYTUFF
 	end_trainer
@@ -6452,7 +6452,7 @@ BikerGroup:
 	tr_mon 57, WEEZING
 	end_trainer
 
-	def_trainer REILLY, "Reilly"
+	def_trainer REILLY, "Hannes"
 	tr_mon 59, WEEZING
 	end_trainer
 

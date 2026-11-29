@@ -119,7 +119,7 @@ Twins, couples and duos write their two names without spaces (Nora&Jo, Erik&Sara
 _Avoid_: Nora & Jo, Sen. & Jun.
 
 **Trainer names**:
-Kristall's name for every trainer from Crystal, in mixed case, also where Polished renamed the trainer (Polished's Wade is Kristall's Greg). Trainers from other games take that game's official German name (FireRed/LeafGreen, HeartGold/SoulSilver); characters take their official German name (Atlas, Athena, Lance and Lambda for the Rocket Executives). Polished's own trainers keep Polished's name, unless an official German one exists. An official name over the limit takes its short form (Josie, Stanis, Tina, Hein, Lee, Ritsu). Names repeat across trainers, as in Kristall.
+Kristall's name for every trainer from Crystal, in mixed case, also where Polished renamed the trainer (Polished's Wade is Kristall's Greg). Trainers from other games take that game's official German name (FireRed/LeafGreen, HeartGold/SoulSilver); characters take their official German name (Atlas, Athena, Lance and Lambda for the Rocket Executives). Polished's own trainers keep Polished's name, unless an official German one exists. An official name over the limit takes its short form (Josie, Stanis, Tina, Hein, Lee, Ritsu, Bene for Benedikt). Names repeat across trainers, as in Kristall.
 
 **Estefan**:
 Psychic Inver, by his official German name.
@@ -129,7 +129,7 @@ _Avoid_: Inver
 The Battle Tower's trainers keep their reference names, except the official characters (Viktor for Palmer, Distmar for Thorton) and the references that only work under another name: Tajiri for Satoshi, Fabre for Tajiri, Bates for Darwin, Venus for Valentine.
 
 **Wonder Trade names**:
-The original trainers of Wonder Trade Pokémon: the official German name of each Pokémon character or version where it has at most 7 letters (Krista, Lance for Proton, Wilma, Sarah for Daisy Oak, Trumm for Mr. Stone); a longer one in the short form decided on the trainer review (Siegfr., Wolfg., Magnol.); a name with no official German one stays as Upstream writes it (Alice, Butch, Cassidy).
+The original trainers of Wonder Trade Pokémon: the official German name of each Pokémon character or version where it has at most 7 letters (Krista, Lance for Proton, Wilma, Sarah for Daisy Oak, Trumm for Mr. Stone); a longer one, or one from this glossary, in the short form decided name by name: cut with a dot (Siegfr., Wolfg., Magnol., Heinr. for Samson Oak, Nachah. for Copycat) or at 7 letters (Lysandr, Seidenb for Silktree, Samanth for Lusamine); a name with no German one stays as Upstream writes it (Alice, Butch, Cassidy).
 
 **In-game trades**:
 Crystal's trade partners and their Pokémon keep Kristall's names (Ralf with Herakles, Tobi, Carmen with Dori, Paul). The Heracross from Pewter City is Herkules: Kristall calls its trainer Paul, so it can't keep Upstream's nickname Paul. The other nicknames stay as Upstream writes them (Mimic, Joey, Chance, Gail, Clarence, Batty).
@@ -408,6 +408,9 @@ _Avoid_: Ersparnisse
 
 **Fleiß**, **Potenzial**:
 The judge machine's pages (Effort, Potential).
+
+**DVs**:
+IVs in the description of the Perfect IVs option (initial options), chosen on the second test round; the judge machine's pages say Potenzial.
 
 **Melden**, **Erstes**, **Zweites**, **Drittes**, **L.Gegner**:
 Choosing Pokémon for the Battle Tower and Battle Factory. L.Gegner marks the beaten opponent's Pokémon in the swap list.

@@ -74,11 +74,11 @@ WonderTradeOTNames1:
 	rawchar "Kukui@@" ; $47
 	rawchar "Willow@" ; $48
 	rawchar "Samuel@" ; $49
-	rawchar "Samson@" ; $4a
+	rawchar "Heinr.@" ; $4a
 	rawchar "Kosmo@@" ; $4b
 	rawchar "Vivian@" ; $4c
 	rawchar "Cedric@" ; $4d
-	rawchar "Silktre" ; $4e
+	rawchar "Seidenb" ; $4e
 	rawchar "Burnett" ; $4f
 	rawchar "Mohn@@@" ; $50
 	rawchar "Klein@@" ; $51
@@ -250,7 +250,7 @@ WonderTradeOTNames1:
 	rawchar "Bromley" ; $f7
 	rawchar "Fabian@" ; $f8
 	rawchar "Pia@@@@" ; $f9
-	rawchar "Lusamin" ; $fa
+	rawchar "Samanth" ; $fa
 	rawchar "Candela" ; $fb
 	rawchar "Blanche" ; $fc
 	rawchar "Spark@@" ; $fd
@@ -291,7 +291,7 @@ WonderTradeOTNames2:
 	rawchar "Sarah@@" ; $1c
 	rawchar "Fuji@@@" ; $1d
 	rawchar "Baoba@@" ; $1e
-	rawchar "Copycat" ; $1f
+	rawchar "Nachah." ; $1f
 	rawchar "Castor@" ; $20
 	rawchar "Irrma@@" ; $21
 	rawchar "Teala@@" ; $22
@@ -318,7 +318,7 @@ WonderTradeOTNames2:
 	rawchar "Mitko@@" ; $37
 	rawchar "Donatus" ; $38
 	rawchar "Frieda@" ; $39
-	rawchar "Samson@" ; $3a
+	rawchar "Heinr.@" ; $3a
 	rawchar "Sonnfr." ; $3b
 	rawchar "Edith@@" ; $3c
 	rawchar "Keiko@@" ; $3d
