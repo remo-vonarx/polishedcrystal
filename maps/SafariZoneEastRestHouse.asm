@@ -22,17 +22,18 @@ SafariZoneEastRestHouse_MapScriptHeader:
 	pokemon_event  5,  5, NIDORAN_M, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_PURPLE, SafariZoneEastRestHouseNidoranMText, -1
 
 SafariZoneEastRestHouseNidorinaText:
-	text "Nidorina: Gyaan!"
+	text "Nidorina: Nido!"
 	done
 
 SafariZoneEastRestHouseNidorinoText:
-	text "Nidorino: Gyuun!"
+	text "Nidorino: Nido!"
 	done
 
 SafariZoneEastRestHouseNidoranFText:
-	text "Nidoran: Kyaoo!"
+	text "Nidoran: Nido"
+	line "nido!"
 	done
 
 SafariZoneEastRestHouseNidoranMText:
-	text "Nidorino: Gauu!"
+	text "Nidorino: Nido!"
 	done

@@ -2578,7 +2578,7 @@ BonslyPokedexEntry::
 
 SECTION "MimeJrPokedexEntry", ROMX
 MimeJrPokedexEntry::
-	db "Mime@"
+	db "Mimen@"
 	text "Ahmt die Bewegun-"
 	next "gen und Gesichts-"
 	next "ausdrücke anderer"

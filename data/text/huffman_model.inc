@@ -175,9 +175,9 @@ MACRO huffman_tree_1
 	x_pair_codes $03, $14, 'h', 'r'
 	x_pair_codes $20, $35, $73, 'i', 'n', $ff
 	x_pair_codes $0c, $1b, $2d, $42, $43, $4c, $58, $5d, $7e, '.', 'b', 'm', 'p'
-	x_pair_codes $00, $10, $12, $1c, $26, $32, $3e, $3f, $52, $56, $7b, 'P', 'f', 'l', 's', 'u'
-	x_pair_codes $0b, $0d, $30, $47, $51, $61, $64, $67, 'D', 'K', 'R', 'S', 'a', 'g', 'o', 'q', 'x', '-', '<DONE>' + HUFFMAN_TOKEN_SHIFT
-	x_pair_codes $3c, $4f, $5e, $60, $6a, $6c, ' ', 'A', 'G', 'H', 'N', 'T', 'd', 'j', 'k', 't', 'v', 'z'
+	x_pair_codes $00, $10, $12, $1c, $26, $32, $3e, $3f, $52, $56, $61, $7b, 'P', 'f', 's', 'u'
+	x_pair_codes $0d, $30, $47, $51, $60, $64, $67, 'D', 'K', 'R', 'S', 'a', 'g', 'l', 'o', 'q', 'x', '-', '<DONE>' + HUFFMAN_TOKEN_SHIFT
+	x_pair_codes $0b, $3c, $4f, $5e, $6a, $6c, ' ', 'A', 'G', 'H', 'N', 'T', 'd', 'j', 'k', 't', 'v', 'z'
 ENDM
 MACRO huffman_tree_2
 	x_pair_codes
@@ -295,8 +295,8 @@ MACRO huffman_tree_10
 	x_pair_codes $0a, $15, $16, $19, $20, $27, $2a, $2c, $3b, $3d, $4b, $5e, '?', 'a', 'e', 'i', 'm', 'n', 's', 'u', 'w', '-', 'ü'
 	x_pair_codes $05, $1a, $1f, $21, $24, $31, $37, $3e, $40, $46, $52, $5f, $60, $63, $74, $7c, ':', '<NEXT>' + HUFFMAN_TOKEN_SHIFT
 	x_pair_codes $04, $13, $25, $2b, $32, $4c, $55, $56, $57, $67, $6c, $72, $79, 'h', $ff
-	x_pair_codes $0b, $11, $18, $23, $4a, $51, $53, $69, $76, 'b', 'r', 'y', '<DONE>' + HUFFMAN_TOKEN_SHIFT, '@' + HUFFMAN_TOKEN_SHIFT
-	x_pair_codes $0f, $41, $44, $47, $49, $7e, 'z', '\'s'
+	x_pair_codes $0b, $11, $23, $4a, $51, $53, $69, $76, 'b', 'r', 'y', 'z', '<DONE>' + HUFFMAN_TOKEN_SHIFT, '@' + HUFFMAN_TOKEN_SHIFT
+	x_pair_codes $0f, $18, $41, $44, $47, $49, $7e, '\'s'
 ENDM
 MACRO huffman_tree_11
 	x_pair_codes
@@ -316,8 +316,8 @@ MACRO huffman_tree_12
 	x_pair_codes
 	x_pair_codes $1b, 'f', '<LINE>' + HUFFMAN_TOKEN_SHIFT
 	x_pair_codes $00, $08, $15, $2b, $3b, $3e, ' ', 'g', 'm', 'r', 's', '<CONT>' + HUFFMAN_TOKEN_SHIFT
-	x_pair_codes $01, $02, $11, $19, $1a, $21, $27, $51, $57, '!', 'b', 'l', 'p'
-	x_pair_codes $03, $07, $0b, $14, $35, $37, $4b, $70, ',', '?', 'a', 'h', '-', 'ß', '<PARA>' + HUFFMAN_TOKEN_SHIFT, $ff
+	x_pair_codes $01, $02, $11, $14, $19, $1a, $21, $27, $51, $57, 'b', 'l', 'p'
+	x_pair_codes $03, $07, $0b, $35, $37, $4b, $70, ',', '?', '!', 'a', 'h', '-', 'ß', '<PARA>' + HUFFMAN_TOKEN_SHIFT, $ff
 	x_pair_codes $0c, $0d, $0f, $13, $16, $1d, $25, $26, $56, $6b, $79, '.', 'e', 'k', 'n', 't', 'z', '…', '<NEXT>' + HUFFMAN_TOKEN_SHIFT
 	x_pair_codes $22, $2a, $40, $41, $46, $52, $53, $5b, $5e, $7d, 'i', 'o', 'u', ':'
 	x_pair_codes $28, $2e, $3c, $47, $55, $63, $64, $6d
@@ -339,11 +339,11 @@ MACRO huffman_tree_14
 	x_pair_codes
 	x_pair_codes $26, 'l', 'o'
 	x_pair_codes $07, $0e, $7c, '.', 'd', 'e', 't', 'ä', 'ü', '<LINE>' + HUFFMAN_TOKEN_SHIFT
-	x_pair_codes $00, $01, $04, $06, $11, $14, $4a, $50, $60, $6e, $7e, ',', '!', 'b', 'k', 'n', '-', '<CONT>' + HUFFMAN_TOKEN_SHIFT
-	x_pair_codes $05, $08, $09, $0b, $15, $16, $24, $53, $54, $5b, 'a', 'p', 'u', 'z', '<PARA>' + HUFFMAN_TOKEN_SHIFT
-	x_pair_codes $02, $0a, $13, $19, $1a, $43, $4b, $66, $7b, '?', 'f', 'g', 'i', 'ö', '…', '<NEXT>' + HUFFMAN_TOKEN_SHIFT, $ff
-	x_pair_codes $0f, $10, $1c, $21, $22, $28, $29, $2a, $55, $65, 'h', 'm', 'y', ':'
-	x_pair_codes $2c, $45, $52, $58, $67, $6d, '<DONE>' + HUFFMAN_TOKEN_SHIFT, '@' + HUFFMAN_TOKEN_SHIFT
+	x_pair_codes $00, $01, $04, $06, $11, $14, $4a, $60, $6e, $7e, ',', '!', 'b', 'k', 'n', '-', '<CONT>' + HUFFMAN_TOKEN_SHIFT
+	x_pair_codes $05, $08, $09, $0a, $0b, $15, $16, $24, $50, $53, $54, $5b, 'a', 'p', 'u', 'z', '<PARA>' + HUFFMAN_TOKEN_SHIFT
+	x_pair_codes $02, $13, $19, $1a, $43, $4b, $66, $7b, '?', 'f', 'g', 'i', 'y', 'ö', '…', '<NEXT>' + HUFFMAN_TOKEN_SHIFT, $ff
+	x_pair_codes $0f, $10, $1c, $21, $22, $28, $29, $2a, $52, $55, $65, 'h', 'm', ':', '<DONE>' + HUFFMAN_TOKEN_SHIFT
+	x_pair_codes $2c, $45, $58, $67, $6d, '@' + HUFFMAN_TOKEN_SHIFT
 ENDM
 MACRO huffman_tree_15
 	x_pair_codes
@@ -378,18 +378,18 @@ MACRO huffman_tree_17
 	x_pair_codes $0f, $1e, $67, '.', ',', '!', 'b', 'g', 'm', 'o', 'r', 'w', '-', '<LINE>' + HUFFMAN_TOKEN_SHIFT
 	x_pair_codes $0e, $14, $15, $19, $37, $3e, $3f, $4b, $4f, $51, $5e, $74, '?', 'x', '<CONT>' + HUFFMAN_TOKEN_SHIFT
 	x_pair_codes $08, $09, $0c, $11, $16, $1a, $21, $27, $2c, $30, $52, $5b, $68, $6c, $77, 'a', 'd', 'k', 'u', 'v', ':', '@' + HUFFMAN_TOKEN_SHIFT, '<PARA>' + HUFFMAN_TOKEN_SHIFT, $ff
-	x_pair_codes $1d, $2a, $2b, $33, $3b, $55, $57, $5f, $65, $75, $79, 'e', 'j', 'n', 'y', 'z', '<NEXT>' + HUFFMAN_TOKEN_SHIFT
-	x_pair_codes $40, $41, $43, $6b, '…', '<DONE>' + HUFFMAN_TOKEN_SHIFT
+	x_pair_codes $1d, $2a, $2b, $33, $3b, $55, $57, $65, $75, $79, 'e', 'j', 'n', 'y', 'z', '…', '<NEXT>' + HUFFMAN_TOKEN_SHIFT
+	x_pair_codes $40, $41, $43, $5f, $6b, '<DONE>' + HUFFMAN_TOKEN_SHIFT
 ENDM
 MACRO huffman_tree_18
 	x_pair_codes
 	x_pair_codes
 	x_pair_codes $1c
 	x_pair_codes $06, $56, 't'
-	x_pair_codes $02, $04, $09, $13, $26, $30, ' ', 'e', $ff
-	x_pair_codes $01, $03, $1f, $20, $28, $31, $3c, $52, $5e, '.', 'l', 'o', 'r', 'ä'
-	x_pair_codes $08, $0f, $24, $27, $2e, $4a, $50, $72, ',', 'a', 'b', 'y', '-', '<LINE>' + HUFFMAN_TOKEN_SHIFT
-	x_pair_codes $0e, $16, $17, $19, $21, $32, $38, $45, $47, $48, $4d, $7b, '!', 's', 'w', ':', 'ö', '<PARA>' + HUFFMAN_TOKEN_SHIFT
+	x_pair_codes $02, $04, $09, $13, $26, $30, $52, 'e', $ff
+	x_pair_codes $01, $03, $1f, $20, $28, $31, $3c, $5e, ' ', '.', 'l', 'o', 'r', 'ä'
+	x_pair_codes $08, $0f, $16, $24, $27, $2e, $4a, $50, $72, ',', 'a', 'b', 'y', '-', '<LINE>' + HUFFMAN_TOKEN_SHIFT
+	x_pair_codes $0e, $17, $19, $21, $32, $45, $47, $48, $4d, $7b, '!', 's', 'w', ':', 'ö', '<PARA>' + HUFFMAN_TOKEN_SHIFT
 	x_pair_codes $18, $46, '\'s', '<CONT>' + HUFFMAN_TOKEN_SHIFT
 ENDM
 MACRO huffman_tree_19

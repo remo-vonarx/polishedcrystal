@@ -412,7 +412,7 @@ GruntM23SeenText:
 	done
 
 GruntM23BeatenText:
-	text "Ack!"
+	text "Uff!"
 	line "Du bist zäh!"
 	done
 

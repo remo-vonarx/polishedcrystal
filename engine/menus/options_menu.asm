@@ -582,7 +582,7 @@ Options_Typeface:
 .Italic:
 	db "Kursiv  @"
 .Serif:
-	db "Serif   @"
+	db "Serifen @"
 .Chicago:
 	db "Chicago @"
 .MICR:
