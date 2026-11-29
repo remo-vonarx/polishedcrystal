@@ -65,5 +65,5 @@ GoldenrodDeptStore2FDirectoryText:
 	line "begleiter"
 
 	para "1S Trainer-"
-	line "   Markt"
+	line "   markt"
 	done

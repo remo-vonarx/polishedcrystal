@@ -54,7 +54,7 @@ CeladonDeptStore1FTeacherText:
 
 CeladonDeptStore1FDirectoryText:
 	text "EG: Kunden-"
-	line "    Information"
+	line "    information"
 
 	para "1S: Zubehör für"
 	line "    Trainer"
