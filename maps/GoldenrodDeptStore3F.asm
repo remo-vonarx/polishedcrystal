@@ -46,5 +46,5 @@ GoldenrodDeptStore3FDirectoryText:
 	line "hungrige"
 
 	para "2S Kampf-"
-	line "   Kollektion"
+	line "   kollektion"
 	done

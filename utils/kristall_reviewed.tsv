@@ -146,3 +146,10 @@ Script_BattleRoomLoop.AskNextBattle	3a86a192	space before the left-aligned numbe
 EcruteakTinTowerEntranceWanderingSageText_GotClearBell	05eb8cc2	re-broken where the English breaks, no lone muss (decided 2026-11-27)
 GenericTrainerBikerReilly	5b4c96a5	Kristall's typo Wer't fixed (decided 2026-11-27)
 BuenaPhoneRadioCardQuestionsText	f9c397c7	Radio-Modul, the Radio Card's German everywhere (GLOSSARY); Kristall's one-off name dropped
+GoldenrodDeptStore1FDirectoryText	f25beb9a	split compound joined in mixed case (Trainer-/markt), as the department store's other signs and #-/flöte
+GoldenrodDeptStore2FDirectoryText	dc08fef9	split compound joined in mixed case (Trainer-/markt), as the department store's other signs and #-/flöte
+GoldenrodDeptStore3FDirectoryText	e69fd152	split compound joined in mixed case (Trainer-/markt), as the department store's other signs and #-/flöte
+CeladonDeptStore4FDirectoryText	bf63ff75	split compound joined in mixed case (Trainer-/markt), as the department store's other signs and #-/flöte
+FisherWiltonHugePoliwagText_Imperial	f5b3eac8	imperial branch: Upstream's units (feet, mph); Kristall's metric line stays in the metric branch
+SproutTower1FGrannyScript	7e42f59d	imperial branch: Upstream's units (feet, mph); Kristall's metric line stays in the metric branch
+CeruleanPokeCenter1FGymGuyScript	595758fd	imperial branch: Upstream's units (feet, mph); Kristall's metric line stays in the metric branch

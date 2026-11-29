@@ -207,9 +207,14 @@ endc
 
 	para "Sind dir irgend-"
 	line "welche Steine im"
+if DEF(FAITHFUL)
 	cont "Weg, dann"
 	cont "zertrümmere sie"
 	cont "einfach!"
+else
+	cont "Weg, dann brich"
+	cont "einfach durch!"
+endc
 	done
 
 Route36LassScript:

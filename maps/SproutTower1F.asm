@@ -33,7 +33,7 @@ SproutTower1FGrannyScript:
 	iftrue_jumptextfaceplayer .MetricText
 	jumpthistextfaceplayer
 
-	text "Ein über 30 m"
+	text "Ein über 100 Fuß"
 	line "grosses Knofensa…"
 
 	para "Man sagt, es wurde"

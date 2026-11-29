@@ -129,7 +129,7 @@ _Avoid_: Inver
 The Battle Tower's trainers keep their reference names, except the official characters (Viktor for Palmer, Distmar for Thorton) and the references that only work under another name: Tajiri for Satoshi, Fabre for Tajiri, Bates for Darwin, Venus for Valentine.
 
 **Wonder Trade names**:
-The original trainers of Wonder Trade Pokémon: the official German name of each Pokémon character or version where it has at most 7 letters (Krista, Lance, Wilma); every other name stays as Upstream writes it (Alice, Butch, Cassidy).
+The original trainers of Wonder Trade Pokémon: the official German name of each Pokémon character or version where it has at most 7 letters (Krista, Lance for Proton, Wilma, Sarah for Daisy Oak, Trumm for Mr. Stone); a longer one in the short form decided on the trainer review (Siegfr., Wolfg., Magnol.); a name with no official German one stays as Upstream writes it (Alice, Butch, Cassidy).
 
 **In-game trades**:
 Crystal's trade partners and their Pokémon keep Kristall's names (Ralf with Herakles, Tobi, Carmen with Dori, Paul). The Heracross from Pewter City is Herkules: Kristall calls its trainer Paul, so it can't keep Upstream's nickname Paul. The other nicknames stay as Upstream writes them (Mimic, Joey, Chance, Gail, Clarence, Batty).

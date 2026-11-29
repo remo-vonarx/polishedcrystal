@@ -288,7 +288,7 @@ WonderTradeOTNames2:
 	rawchar "Joy@@@@" ; $19
 	rawchar "Rocky@@" ; $1a
 	rawchar "Delia@@" ; $1b
-	rawchar "Daisy@@" ; $1c
+	rawchar "Sarah@@" ; $1c
 	rawchar "Fuji@@@" ; $1d
 	rawchar "Baoba@@" ; $1e
 	rawchar "Copycat" ; $1f
