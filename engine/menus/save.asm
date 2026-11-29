@@ -12,7 +12,9 @@ SaveMenu:
 	ld b, BANK(WouldYouLikeToSaveTheGameText)
 	call MapTextbox
 	call LoadMenuTextbox
-	call YesNoBox
+	call ClearSpritesUnderSaveYesNoBox
+	lb bc, 0, 9
+	call PlaceYesNoBox
 	ld a, [wMenuCursorY]
 	dec a
 	call CloseWindow
@@ -31,6 +33,37 @@ SaveMenu:
 	call ExitMenu
 	call CopyTilemapAtOnce
 	scf
+	ret
+
+ClearSpritesUnderSaveYesNoBox:
+; Hide the sprites under the save menu's Ja/Nein box at the left
+; (columns 0-6 from row 9), as ClearSpritesUnderYesNoBox does at the right.
+	ld hl, wShadowOAMSprite00
+	ld c, OAM_COUNT
+.loop
+	ld a, [hli] ; YCoord
+	cp 10 * TILE_WIDTH + 1
+	jr c, .next
+	ld a, [hl] ; XCoord
+	cp 8 * TILE_WIDTH
+	jr nc, .next
+	dec hl
+	ld [hl], OAM_YCOORD_HIDDEN
+	inc hl
+.next
+	assert OBJ_SIZE == 4
+	inc hl
+	inc hl
+	inc hl
+	dec c
+	jr nz, .loop
+	ldh a, [hOAMUpdate]
+	push af
+	ld a, TRUE
+	ldh [hOAMUpdate], a
+	call DelayFrame
+	pop af
+	ldh [hOAMUpdate], a
 	ret
 
 SaveAfterLinkTrade:

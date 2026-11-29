@@ -98,7 +98,7 @@ BSODMessage:
 	next1 "Absturz dem Ent-"
 	next1 "wickler Rangi42:"
 	next1 "tinyurl.com/pkpc3."
-	next  "Fehler:"
+	next  "Fehler"
 	done
 
 VBABSODMessage:
@@ -110,7 +110,7 @@ VBABSODMessage:
 	next1 "besseren Emulator,"
 	next1 "z.B. BGB, mGBA"
 	next1 "oder Gambatte."
-	next  "Fehler:"
+	next  "Fehler"
 	done
 
 BSODErrorStrings:

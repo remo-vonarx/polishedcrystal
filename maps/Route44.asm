@@ -463,7 +463,7 @@ FisherWiltonHugePoliwagText_Imperial:
 
 	para "Ich könnte"
 	line "schwören, dass es"
-	cont "5 Meter lang war!"
+	cont "16 Fuß lang war!"
 	done
 
 FisherWiltonHugePoliwagText_Metric:

@@ -533,7 +533,7 @@ DisplaySaveInfoOnContinue:
 	jr DisplayNormalContinueData
 
 DisplaySaveInfoOnSave:
-	lb de, 0, 0
+	lb de, 2, 0
 	; fallthrough
 
 DisplayNormalContinueData:

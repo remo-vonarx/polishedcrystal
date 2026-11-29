@@ -172,5 +172,5 @@ CeladonDeptStore4FDirectoryText:
 	line "Für Dich Sprechen!"
 
 	para "3S: Geschenk-"
-	line "    Artikel"
+	line "    artikel"
 	done

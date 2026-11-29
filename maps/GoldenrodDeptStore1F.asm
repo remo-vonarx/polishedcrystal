@@ -58,10 +58,10 @@ GoldenrodDeptStore1FDirectoryText:
 	text "EG Info-Schalter"
 
 	para "1S Trainer-"
-	line "   Markt"
+	line "   markt"
 
 	para "2S Kampf-"
-	line "   Kollektion"
+	line "   kollektion"
 
 	para "3S Arznei"
 

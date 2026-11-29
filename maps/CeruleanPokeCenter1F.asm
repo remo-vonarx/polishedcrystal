@@ -43,7 +43,7 @@ CeruleanPokeCenter1FGymGuyScript:
 	text "Mit einer Ge-"
 	line "schwindigkeit von"
 
-	para "über 550km/h reist"
+	para "über 340 mph reist"
 	line "der Magnetzug in"
 
 	para "null Komma nichts"
