@@ -164,7 +164,7 @@ _Avoid_: Team Valor, Team Mystic, Team Instinct, Teamleitung
 The Celadon Four, the four strong trainers of the Prismania-Uni (own translation).
 
 **Quoted songs and foreign speech**:
-Lyrics that trainers quote (Ramones, Pink Floyd, Rush, The Trashmen) stay in English, Blaise speaks French as in Upstream (so does Eldred's Meowth: Miaou!), and battle cries and sounds stay as written (Urrgggh!, Pyopyo…).
+Lyrics that trainers quote (Ramones, Pink Floyd, Rush, The Trashmen) stay in English, Blaise speaks French as in Upstream (so does Eldred's Meowth: Miaou!), and battle cries and sounds stay as written (Urrgggh!, Pyopyo…, Yeehaw!), except where Kristall has a German word for the same sound: Uff! for Ack!, Schluck… for Ulp… and Gulp, and Nido for every cry of the Nidoran family (Nidorino: Nido!).
 
 **Trainer**, **Kleiner**, **Freund** (the player):
 Polished's own text calls the player in the literal masculine, as Kristall does ("Du bist ein starker Trainer!"), whichever picture the player chose. Confirmed line by line; a few lines are reworded where the rewording reads better ("Nimm ihn, als Zeichen unserer Freundschaft!").
@@ -419,13 +419,21 @@ Choosing Pokémon for the Battle Tower and Battle Factory. L.Gegner marks the be
 Gewinnpunkte (Battle Points); Pkt for points in the corner boxes.
 
 **Glück**:
-The trendy phrase that opens the Glücksinsel (Lucky). **Nichts** is the trend before the player sets one.
+The trendy phrase that opens the Glücksinsel (Lucky). **Nichts** is the trend when the player names an empty one; a new game starts with **Prism**, the fan game's name, kept as in the music player.
 
 **RH-Einsteiger**, **RH-Meister**:
 The Hall of Fame's headings, Kristall's words.
 
 **24 hours, metric**:
-What a new game starts with, as in Kristall; Upstream starts with 12 hours and imperial units.
+What a new game starts with, as in Kristall; Upstream starts with 12 hours and imperial units. The other settings keep Upstream's words: AM and PM on the 12-hour clock, Imperial beside Metrisch. Metric numbers keep the decimal point, as Kristall prints them (0.9m, 6.4kg, 178.6cm).
+
+**Serifen**:
+The serif font in the options, beside Normal, Schmal, Fett and Kursiv; Chicago and MICR are font names.
+_Avoid_: Serif
+
+**Layer-8-Problem**:
+The crash screen's reason when the player messes with Game Freak's game program (PEBKAC), a German IT joke for the same idea.
+_Avoid_: PEBKAC
 
 ## Descriptions
 
@@ -599,7 +607,7 @@ The roof signs of Gyms and Marts, as on Kristall's roofs.
 _Avoid_: GYM, MART
 
 **KAUF**, **LIGA**:
-Polished's own roof signs (DEPT, LEAGUE) on the department stores and the Pokémon League: the first word of Kaufhaus, and the Liga of #mon Liga. Own.
+Polished's own roof signs (DEPT, LEAGUE) on the department stores and the Pokémon League: the first word of Kaufhaus, and the Liga of #mon Liga. Own. The decor shop beside Celadon's department store (Upstream's DECO) shows KAUF too, as it shares the sign's first tile.
 
 **GAMES**:
 The Game Corners' roof sign stays English, as Upstream draws it (decided 2026-11-26).

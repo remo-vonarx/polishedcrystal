@@ -181,7 +181,7 @@ GenericTrainerSwimmermElmo:
 	done
 
 .BeatenText: ; text > text
-	text "Ulp…"
+	text "Schluck…"
 	done
 
 GenericTrainerPicnickerCheyenne:

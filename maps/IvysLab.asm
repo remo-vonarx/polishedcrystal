@@ -215,7 +215,7 @@ IvysLabNidorinoScript:
 	done
 
 .WeakCry:
-	text "Nidorino: Gyun…"
+	text "Nidorino: Nido…"
 	done
 
 .Healed:

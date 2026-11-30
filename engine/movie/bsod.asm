@@ -149,7 +149,7 @@ BSODErrorStrings:
 .WindowOverflow:   text "Fensterüberlauf@"
 .WindowUnderflow:  text "Fensterunterlauf@"
 .SRAMMismatch:     text "SRAM/WRAM ungleich@"
-.PEBKAC:           text "PEBKAC@"
+.PEBKAC:           text "Layer-8-Problem@"
 .UnknownError:     text "Unbekannt@"
 
 CheckVBA:

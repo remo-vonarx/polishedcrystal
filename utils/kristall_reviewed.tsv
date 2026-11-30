@@ -153,3 +153,11 @@ CeladonDeptStore4FDirectoryText	bf63ff75	split compound joined in mixed case (Tr
 FisherWiltonHugePoliwagText_Imperial	f5b3eac8	imperial branch: Upstream's units (feet, mph); Kristall's metric line stays in the metric branch
 SproutTower1FGrannyScript	7e42f59d	imperial branch: Upstream's units (feet, mph); Kristall's metric line stays in the metric branch
 CeruleanPokeCenter1FGymGuyScript	595758fd	imperial branch: Upstream's units (feet, mph); Kristall's metric line stays in the metric branch
+SafariZoneEastRestHouseNidorinoText	c4fae6b9	Kristall's Nidoran-family cry (Nido), decided on the gap review
+SafariZoneEastRestHouseNidoranFText	cc34673c	Kristall's Nidoran-family cry (Nido), decided on the gap review
+SafariZoneEastRestHouseNidoranMText	38953d23	Kristall's Nidoran-family cry (Nido), decided on the gap review
+BattleTower1FContinueChallenge.WonChallenge2	af5da167	Kristall's German; Upstream ends on prompt without pret's empty para
+BattleFactory1FContinueChallenge.WonChallenge2	af5da167	Kristall's German; Upstream ends on prompt without pret's empty para
+_BuenaHereYouGoText	716b2f63	Kristall's German; Upstream ends on done without pret's empty para
+_BuenaNotEnoughPointsText	5ac80f1f	Kristall's German; Upstream ends on done without pret's empty para
+_BuenaNoRoomText	136a2fb9	Kristall's German; Upstream ends on done without pret's empty para

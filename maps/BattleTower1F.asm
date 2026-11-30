@@ -95,7 +95,6 @@ BattleTower1FContinueChallenge:
 		line "ner besiegt! Dafür"
 		para "erhältst du einen"
 		line "Preis!"
-		para ""
 		prompt
 	; Commit the challenge result even if the Bag cannot fit the prize.
 	verbosegiveitem_unsafe ABILITYPATCH
