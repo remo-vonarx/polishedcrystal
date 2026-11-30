@@ -4147,21 +4147,18 @@ _BuenaIsThatRightText::
 SECTION "_BuenaHereYouGoText", ROMX
 _BuenaHereYouGoText::
 	text "Und los!"
-	para ""
 	done
 
 SECTION "_BuenaNotEnoughPointsText", ROMX
 _BuenaNotEnoughPointsText::
 	text "Du hast nicht ge-"
 	line "nügend Punkte."
-	para ""
 	done
 
 SECTION "_BuenaNoRoomText", ROMX
 _BuenaNoRoomText::
 	text "Du hast keinen"
 	line "Platz dafür."
-	para ""
 	done
 
 SECTION "_BuenaComeAgainText", ROMX

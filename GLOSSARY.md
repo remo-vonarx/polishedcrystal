@@ -425,7 +425,7 @@ The trendy phrase that opens the Glücksinsel (Lucky). **Nichts** is the trend w
 The Hall of Fame's headings, Kristall's words.
 
 **24 hours, metric**:
-What a new game starts with, as in Kristall; Upstream starts with 12 hours and imperial units. The other settings keep Upstream's words: AM and PM on the 12-hour clock, Imperial beside Metrisch.
+What a new game starts with, as in Kristall; Upstream starts with 12 hours and imperial units. The other settings keep Upstream's words: AM and PM on the 12-hour clock, Imperial beside Metrisch. Metric numbers keep the decimal point, as Kristall prints them (0.9m, 6.4kg, 178.6cm).
 
 **Serifen**:
 The serif font in the options, beside Normal, Schmal, Fett and Kursiv; Chicago and MICR are font names.

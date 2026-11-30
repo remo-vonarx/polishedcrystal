@@ -162,11 +162,11 @@ MACRO huffman_tree_0
 	x_pair_codes $04, $0b, $0f, $13, $14, $1a, $1c, $1f, $22, $29, $32, $33, $39, $47, $6f, $71, 'B', 'D', 'F', 'G', 'H', 'K', 'L', 'M', 'P', 'T', 'f', 'w', '#mon' + HUFFMAN_TOKEN_SHIFT
 	x_pair_codes $02, $03, $09, $0d, $18, $24, $2c, $2e, $31, $3a, $41, $46, $64, $68, $6b, $6e, $70, ' ', 'C', 'I', 'J', 'N', 'O', 'R', 'V', 'g', 'k', 'm', 'n', '<PLAYER>' + HUFFMAN_TOKEN_SHIFT, '@' + HUFFMAN_TOKEN_SHIFT
 	x_pair_codes $10, $1d, $26, $3d, $44, $49, $52, $5e, $6c, $6d, $78, $7d, 'U', 'Z', 'b', 'j', 'o', 'p', 's', 't', 'z', 'ü', '…', '#' + HUFFMAN_TOKEN_SHIFT
-	x_pair_codes $01, $0e, $20, $48, $56, $63, $66, $76, '.', 'h', 'l', 'r', '<LINE>' + HUFFMAN_TOKEN_SHIFT, '<USER>' + HUFFMAN_TOKEN_SHIFT
-	x_pair_codes $30, $5b, $5c, $65, $75, 'Y', '(', '!', 'c', 'd', 'e', 'i', 'v', '-', '1', '2', '3', '<CONT>' + HUFFMAN_TOKEN_SHIFT, $ff
-	x_pair_codes $3c, ',', '?', '“', 'Ä', 'ä', 'Ü', '4', '¥', '<TARGET>' + HUFFMAN_TOKEN_SHIFT
-	x_pair_codes $36, $62, 'Q', 'a', 'ö', '♪', '5', '6', '<DONE>' + HUFFMAN_TOKEN_SHIFT, '<PARA>' + HUFFMAN_TOKEN_SHIFT, '<ENEMY>' + HUFFMAN_TOKEN_SHIFT
-	x_pair_codes $19, $25, $4a, $4e, $50, 'q', 'y', 'Ö', '♥', '<RIVAL>' + HUFFMAN_TOKEN_SHIFT
+	x_pair_codes $01, $0e, $20, $48, $63, $66, $76, '.', 'h', 'l', 'r', '<LINE>' + HUFFMAN_TOKEN_SHIFT, '<USER>' + HUFFMAN_TOKEN_SHIFT
+	x_pair_codes $30, $56, $5b, $5c, $65, $75, 'Y', '(', '!', 'c', 'd', 'e', 'i', 'v', '“', '-', '1', '2', '3', '<CONT>' + HUFFMAN_TOKEN_SHIFT, $ff
+	x_pair_codes $3c, ',', '?', 'Ä', 'ä', 'Ü', '4', '5', '¥', '<TARGET>' + HUFFMAN_TOKEN_SHIFT
+	x_pair_codes $00, $36, $4a, $62, 'Q', 'a', 'ö', '♪', '6', '<PARA>' + HUFFMAN_TOKEN_SHIFT, '<ENEMY>' + HUFFMAN_TOKEN_SHIFT
+	x_pair_codes $19, $25, $4e, $50, 'q', 'y', 'Ö', '♥', '<RIVAL>' + HUFFMAN_TOKEN_SHIFT, '<DONE>' + HUFFMAN_TOKEN_SHIFT
 ENDM
 MACRO huffman_tree_1
 	x_pair_codes
